@@ -1,0 +1,35 @@
+.custom-navbar {
+  background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+}
+.brand-logo {
+  font-size: 1.8rem;
+}
+.nav-link-custom {
+  color: #f0f0f0;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  position: relative;
+}
+.nav-link-custom:hover {
+  color: #ffcc00;
+}
+
+.nav-link-custom.active {
+  color: #ffcc00;
+  font-weight: 600;
+}
+.nav-link-custom::after {
+  content: "";
+  display: block;
+  height: 2px;
+  width: 0%;
+  background: #ffcc00;
+  transition: width 0.3s;
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+}
+.nav-link-custom:hover::after,
+.nav-link-custom.active::after {
+  width: 100%;
+}

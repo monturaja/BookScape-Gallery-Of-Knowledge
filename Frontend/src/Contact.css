@@ -1,0 +1,37 @@
+.contact-card, .contact-form-card {
+  background: #ffffff;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.shadow-hover:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+.contact-card h5 {
+  color: #1b263b;
+  font-size: 1.2rem;
+}
+.contact-card p {
+  font-size: 0.95rem;
+}
+.contact-form-card form .form-control {
+  border-radius: 10px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.contact-form-card form .form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 8px rgba(13, 110, 253, 0.3);
+}
+.btn-dark {
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+.btn-dark:hover {
+  background: #0d6efd;
+  border-color: #0d6efd;
+}
+@media (max-width: 768px) {
+  .contact-card, .contact-form-card {
+    padding: 2rem 1.5rem;
+  }
+}
